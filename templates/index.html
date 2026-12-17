@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT Intelligence Hub</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brandmark">◈</span><div><b>OBSIDIAN</b><small>INTELLIGENCE HUB</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav active">◫ &nbsp; Investigation console</button>
+    <button class="nav" id="reportNav">▤ &nbsp; Session reports</button>
+    <div class="side-label">MODULES</div>
+    <div class="module-list">
+      <span>◉ &nbsp; Public web research</span><span>◎ &nbsp; Username self-audit</span>
+      <span>✉ &nbsp; Email metadata</span><span>⌕ &nbsp; Phone format check</span>
+      <span>⌘ &nbsp; Domain intelligence</span><span>⌁ &nbsp; Scam indicators</span>
+      <span>⟷ &nbsp; Evidence relationships</span>
+    </div>
+    <div class="side-bottom"><span class="dot"></span> LOCAL ANALYSIS SERVER <small>Privacy-first build · v1.0</small></div>
+  </aside>
+  <main>
+    <header><div><div class="eyebrow">SECURE WORKSPACE / OVERVIEW</div><h1>Investigation console</h1></div><div class="status"><i></i> SYSTEM READY <span>●</span></div></header>
+    <section class="hero">
+      <div><div class="eyebrow cyan">OPEN-SOURCE INTELLIGENCE</div><h2>Turn public signals into<br><em>verifiable insight.</em></h2>
+      <p>Analyze public-facing technical metadata, organize evidence, and produce traceable reports — without accessing private or stolen information.</p></div>
+      <div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="core">◈</div><div class="node n1">DNS</div><div class="node n2">WEB</div><div class="node n3">TLS</div></div>
+    </section>
+    <section class="workspace">
+      <div class="panel search-panel">
+        <div class="panel-head"><div><div class="eyebrow">NEW ANALYSIS</div><h3>Choose an intelligence module</h3></div><span class="tag">AUTHORIZED USE ONLY</span></div>
+        <div class="tabs" id="tabs">
+          <button class="tab selected" data-mode="public_web">Public web</button><button class="tab" data-mode="username">Username</button>
+          <button class="tab" data-mode="email">Email</button><button class="tab" data-mode="phone">Phone</button><button class="tab" data-mode="domain">Domain</button>
+        </div>
+        <label id="inputLabel" for="target">SEARCH TERM</label>
+        <div class="input-row"><input id="target" placeholder="Enter a public topic, organization, or professional profile…" autocomplete="off"><button id="analyze">ANALYZE <b>↗</b></button></div>
+        <div class="hint" id="hint">Public-source research only. Do not submit sensitive personal information.</div>
+        <div id="error" class="error"></div>
+      </div>
+      <div class="panel result-panel">
+        <div class="panel-head"><div><div class="eyebrow">LIVE OUTPUT</div><h3>Analysis results</h3></div><span class="live"><i></i> SESSION</span></div>
+        <div id="empty" class="empty"><div class="empty-icon">⌁</div><b>Awaiting input</b><p>Choose a module and run an analysis. Results and limitations will appear here.</p></div>
+        <pre id="output" hidden></pre>
+        <div class="result-actions"><button id="download" disabled>↓ EXPORT SESSION JSON</button><span>Evidence should be independently verified.</span></div>
+      </div>
+    </section>
+    <section class="bottom-grid">
+      <div class="panel"><div class="eyebrow">OPERATING PRINCIPLES</div><h3>Evidence over assumptions.</h3><p class="muted">Every observation should have a source, timestamp, and confidence level. A match is not proof of identity.</p></div>
+      <div class="panel safety"><div class="safe-icon">✓</div><div><b>Privacy guardrails enabled</b><p>Credential dumps, private records, doxxing workflows, and unauthorized account enumeration are not supported.</p></div></div>
+    </section>
+    <footer>OBSIDIAN INTELLIGENCE HUB <span>BUILT FOR RESPONSIBLE RESEARCH</span></footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
